@@ -577,7 +577,7 @@ async function init() {
 
   try {
     // Sheets beolvasás
-    const url = `https://sheets.googleapis.com/v4/spreadsheets/${CONFIG.sheetsId}/values/Album%20kezel%C5%91!A2:M100?key=${CONFIG.apiKey}`;
+    const url = `https://sheets.googleapis.com/v4/spreadsheets/${CONFIG.sheetsId}/values/Album%20kezel%C5%91!A2:M200?key=${CONFIG.apiKey}`;
     const resp = await fetch(url);
     if (!resp.ok) throw new Error('Sheets API hiba: ' + resp.status);
     const data = await resp.json();
